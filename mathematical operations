@@ -1,0 +1,22 @@
+// perform mathematical operations.
+#include<stdio.h>
+#include<conio.h>
+int main()
+{
+  int a,b;
+  int sum,sub,mul,div,modulo;
+
+  printf("enter 1st number :");
+  scanf("%d" ,&a);
+  printf("enter 2nd number :");
+  scanf("%d" ,&b);
+
+  printf("\n---*OPERATIONS*---\n);
+  printf("%d + %d = %d\n" ,a,b,a+b);
+  printf("%d - %d = %d\n" ,a,b,a-b);
+  printf("%d * %d = %d\n" ,a,b,a*b);
+  printf("%d / %d = %d\n" ,a,b,a/b);
+  printf("%d % %d = %d\n" ,a,b,a%b);
+
+return 0;
+}
